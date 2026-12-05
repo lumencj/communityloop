@@ -1,0 +1,423 @@
+[
+{
+"id": "s1",
+"d": 4,
+"title": "Winter Lights Festival",
+"cat": "community",
+"comm": "Fremont",
+"time": "17:00",
+"end": "20:00",
+"place": "Central Park Lake Pavilion",
+"org": "Fremont Parks & Recreation",
+"contact": "parks@example.org",
+"cost": "Free",
+"aud": "All ages",
+"desc": "Stroll the lakeside lights, enjoy hot cocoa and live music from local school bands. Food trucks on site. Strollers and wheelchairs welcome on the paved loop.",
+"views": 214,
+"src": "scan",
+"design": {
+"style": "festival",
+"accent": "#ffd166",
+"headline": "Winter Lights Festival",
+"tagline": "A glowing night by the lake",
+"details": [
+"Lakeside light trail",
+"Hot cocoa and school bands",
+"Food trucks on site"
+],
+"cta": "Free for everyone"
+},
+"date": "2026-12-12"
+},
+{
+"id": "s2",
+"d": 7,
+"title": "City Council Meeting: Downtown Bike Lanes",
+"cat": "council",
+"comm": "Fremont",
+"time": "19:00",
+"end": "21:00",
+"place": "City Hall Council Chambers",
+"org": "City of Fremont",
+"contact": "clerk@example.org",
+"cost": "Free",
+"aud": "Residents",
+"desc": "The council will vote on protected bike lanes along Capitol Ave. Public comment is open in person or by Zoom. Submit written comments by 5 PM the day before.",
+"views": 98,
+"src": "portal",
+"design": {
+"style": "civic",
+"accent": "#1f6feb",
+"headline": "Downtown Bike Lanes: Have Your Say",
+"tagline": "City Council public hearing",
+"details": [
+"Vote on protected lanes on Capitol Ave",
+"Comment in person or on Zoom",
+"Written comments due 5 PM the day before"
+],
+"cta": "Your voice counts"
+},
+"date": "2026-12-15"
+},
+{
+"id": "s3",
+"d": 2,
+"title": "Bilingual Family Storytime",
+"cat": "family",
+"comm": "Fremont",
+"time": "10:30",
+"end": "11:15",
+"place": "Fremont Main Library, Room B",
+"org": "Alameda County Library",
+"contact": "",
+"cost": "Free",
+"aud": "Kids 2-6 and caregivers",
+"desc": "Stories, songs and rhymes in English and Spanish. Every child takes home a free book while supplies last.",
+"views": 143,
+"src": "scan",
+"design": {
+"style": "playful",
+"accent": "#ff6b9a",
+"headline": "Bilingual Storytime",
+"tagline": "Cuentos, songs and rhymes",
+"details": [
+"Stories in English and Spanish",
+"A free book for every child",
+"Ages 2 to 6 with a grown-up"
+],
+"cta": "¡Bienvenidos!"
+},
+"date": "2026-12-12"
+},
+{
+"id": "s4",
+"d": 3,
+"title": "Senior Tech Help Hour",
+"cat": "seniors",
+"comm": "Cupertino",
+"time": "13:00",
+"end": "15:00",
+"place": "Cupertino Senior Center",
+"org": "Monta Vista AI Club",
+"contact": "aiclub@example.org",
+"cost": "Free",
+"aud": "Adults 60+",
+"desc": "Bring your phone, tablet or laptop. Student volunteers help with video calls, photos, scam texts and setting up apps. One-on-one help in English, Mandarin and Hindi.",
+"views": 87,
+"src": "generated",
+"design": {
+"style": "friendly",
+"accent": "#7c5cff",
+"headline": "Tech Help, No Judgment",
+"tagline": "Phones, tablets and laptops made easy",
+"details": [
+"One-on-one help from student volunteers",
+"Spot scam texts and calls",
+"English, Mandarin and Hindi"
+],
+"cta": "Drop in anytime"
+},
+"date": "2026-12-14"
+},
+{
+"id": "s5",
+"d": 1,
+"title": "Free ESL Conversation Circle",
+"cat": "learning",
+"comm": "Milpitas",
+"time": "18:30",
+"end": "20:00",
+"place": "Milpitas Library, Community Room",
+"org": "Milpitas Adult Education",
+"contact": "",
+"cost": "Free",
+"aud": "Adults learning English",
+"desc": "Practice everyday English in a relaxed small group. All levels welcome. Volunteers help with job interviews, doctor visits and school conferences.",
+"views": 66,
+"src": "scan",
+"design": {
+"style": "tearoff",
+"accent": "#2a9d8f",
+"headline": "Practice English, Make Friends",
+"tagline": "Free conversation circle for adults",
+"details": [
+"All levels welcome",
+"Job interviews, doctor visits, school talks",
+"Small, relaxed groups"
+],
+"cta": "Just drop in"
+},
+"date": "2026-12-11"
+},
+{
+"id": "s6",
+"d": 9,
+"title": "Holiday Lantern Making Workshop",
+"cat": "arts",
+"comm": "San Ramon",
+"time": "14:00",
+"end": "16:00",
+"place": "San Ramon Community Center",
+"org": "Tri-Valley Arts Council",
+"contact": "",
+"cost": "$5 materials fee",
+"aud": "Ages 8+",
+"desc": "Build a paper lantern inspired by traditions from around the world. All materials provided. Lanterns light up the evening parade the following week.",
+"views": 52,
+"src": "portal",
+"design": {
+"style": "festival",
+"accent": "#ff9f43",
+"headline": "Make a Holiday Lantern",
+"tagline": "Traditions from around the world",
+"details": [
+"All materials provided",
+"Ages 8 and up",
+"Lanterns light up next week's parade"
+],
+"cta": "$5 materials"
+},
+"date": "2026-12-19"
+},
+{
+"id": "s7",
+"d": 4,
+"title": "Stevens Creek Cleanup Day",
+"cat": "volunteer",
+"comm": "Mountain View",
+"time": "09:00",
+"end": "12:00",
+"place": "Stevens Creek Trail, Evelyn Ave entrance",
+"org": "Friends of Stevens Creek",
+"contact": "",
+"cost": "Free",
+"aud": "Ages 12+, students earn service hours",
+"desc": "Help remove trash before winter storms carry it to the Bay. Gloves, grabbers and snacks provided. Wear closed-toe shoes.",
+"views": 75,
+"src": "scan",
+"design": {
+"style": "nature",
+"accent": "#2e9e5b",
+"headline": "Clean the Creek",
+"tagline": "Before winter storms carry trash to the Bay",
+"details": [
+"Gloves, grabbers and snacks provided",
+"Students earn service hours",
+"Wear closed-toe shoes"
+],
+"cta": "Volunteer"
+},
+"date": "2026-12-13"
+},
+{
+"id": "s8",
+"d": 6,
+"title": "Mission Peak Sunrise Hike",
+"cat": "outdoors",
+"comm": "Fremont",
+"time": "06:30",
+"end": "09:30",
+"place": "Stanford Ave Staging Area",
+"org": "Fremont Trail Walkers",
+"contact": "",
+"cost": "Free",
+"aud": "Experienced hikers",
+"desc": "A steady-paced group hike to the summit for sunrise. Bring a headlamp, water and layers. Turns back if conditions are unsafe.",
+"views": 61,
+"src": "portal",
+"design": {
+"style": "nature",
+"accent": "#f4a261",
+"headline": "Sunrise on Mission Peak",
+"tagline": "Group hike to the summit",
+"details": [
+"Bring a headlamp and layers",
+"Steady, social pace",
+"For experienced hikers"
+],
+"cta": "Meet at 6:30 AM"
+},
+"date": "2026-12-19"
+},
+{
+"id": "s9",
+"d": 3,
+"title": "Grand Opening: Pho Bay Kitchen",
+"cat": "business",
+"comm": "Milpitas",
+"time": "11:00",
+"end": "21:00",
+"place": "412 N Main St, Milpitas",
+"org": "Pho Bay Kitchen",
+"contact": "",
+"cost": "20% off opening weekend",
+"aud": "Everyone",
+"desc": "Family-owned Vietnamese kitchen opening its doors. Free spring roll with every bowl on opening day. Menus in English and Vietnamese.",
+"views": 120,
+"src": "generated",
+"promo": true,
+"design": {
+"style": "bold",
+"accent": "#8cc63f",
+"headline": "Pho Bay Kitchen Is Open",
+"tagline": "Family recipes, made fresh daily",
+"details": [
+"20% off opening weekend",
+"Free spring roll with every bowl",
+"Menus in English and Vietnamese"
+],
+"cta": "Stop by this weekend"
+},
+"date": "2026-12-12"
+},
+{
+"id": "s10",
+"d": 5,
+"title": "Community Food Distribution",
+"cat": "community",
+"comm": "San Ramon",
+"time": "10:00",
+"end": "13:00",
+"place": "St. Joan Parish Parking Lot",
+"org": "Tri-Valley Food Pantry",
+"contact": "",
+"cost": "Free",
+"aud": "Any household in need",
+"desc": "Fresh produce, pantry staples and holiday meal kits. No ID or paperwork required. Volunteers available in Spanish and Tagalog.",
+"views": 133,
+"src": "scan",
+"design": {
+"style": "tearoff",
+"accent": "#e76f51",
+"headline": "Free Food for Families",
+"tagline": "Produce, pantry staples and holiday meal kits",
+"details": [
+"No ID or paperwork needed",
+"Spanish and Tagalog volunteers",
+"Every household welcome"
+],
+"cta": "Everyone is welcome"
+},
+"date": "2026-12-13"
+},
+{
+"id": "s11",
+"d": 8,
+"title": "Planning Commission: Stevens Creek Housing",
+"cat": "council",
+"comm": "Cupertino",
+"time": "18:45",
+"end": "21:00",
+"place": "Cupertino Community Hall",
+"org": "City of Cupertino",
+"contact": "",
+"cost": "Free",
+"aud": "Residents",
+"desc": "Review of a proposed 220-unit mixed-use building on Stevens Creek Blvd. Residents can speak for up to 3 minutes during public comment.",
+"views": 71,
+"src": "portal",
+"design": {
+"style": "civic",
+"accent": "#c2410c",
+"headline": "New Housing on Stevens Creek",
+"tagline": "Planning Commission review",
+"details": [
+"220-unit mixed-use proposal",
+"Speak for up to 3 minutes",
+"Open to all residents"
+],
+"cta": "Public comment open"
+},
+"date": "2026-12-16"
+},
+{
+"id": "s12",
+"d": 10,
+"title": "Teen Coding Night",
+"cat": "learning",
+"comm": "Cupertino",
+"time": "16:00",
+"end": "18:00",
+"place": "Cupertino Library Teen Space",
+"org": "Cupertino Library",
+"contact": "",
+"cost": "Free",
+"aud": "Grades 7-12",
+"desc": "Build a small AI project with mentors. No experience needed. Laptops available to borrow. Pizza at 5 PM.",
+"views": 58,
+"src": "scan",
+"design": {
+"style": "clean",
+"accent": "#6d28d9",
+"headline": "Teen Coding Night",
+"tagline": "Build your first AI project",
+"details": [
+"No experience needed",
+"Laptops to borrow",
+"Pizza at 5 PM"
+],
+"cta": "Grades 7 to 12"
+},
+"date": "2026-12-18"
+},
+{
+"id": "s13",
+"d": 12,
+"title": "Holiday Toy Drive Drop-off",
+"cat": "volunteer",
+"comm": "Fremont",
+"time": "09:00",
+"end": "17:00",
+"place": "Fremont Fire Station 1",
+"org": "Fremont Firefighters Association",
+"contact": "",
+"cost": "Bring a new, unwrapped toy",
+"aud": "Everyone",
+"desc": "Drop off new, unwrapped toys for local kids. Teens can sign up to help sort and wrap on weekends.",
+"views": 49,
+"src": "portal",
+"design": {
+"style": "playful",
+"accent": "#e63946",
+"headline": "Holiday Toy Drive",
+"tagline": "Help every kid open a gift",
+"details": [
+"New, unwrapped toys only",
+"Drop off 9 AM to 5 PM",
+"Teens: help sort and wrap"
+],
+"cta": "Give joy"
+},
+"date": "2026-12-20"
+},
+{
+"id": "s14",
+"d": 11,
+"title": "Youth Soccer Winter Clinic",
+"cat": "family",
+"comm": "Mountain View",
+"time": "10:00",
+"end": "12:00",
+"place": "Rengstorff Park Field 2",
+"org": "Mountain View Youth Soccer",
+"contact": "",
+"cost": "$15, scholarships available",
+"aud": "Ages 6-12",
+"desc": "Skills, drills and fun games led by high school varsity players. Cleats and shin guards recommended. Spanish-speaking coaches on site.",
+"views": 44,
+"src": "scan",
+"design": {
+"style": "friendly",
+"accent": "#0ea5e9",
+"headline": "Winter Soccer Clinic",
+"tagline": "Skills, drills and fun games",
+"details": [
+"Led by varsity players",
+"Spanish-speaking coaches",
+"Scholarships available"
+],
+"cta": "Ages 6 to 12"
+},
+"date": "2026-12-20"
+}
+]
